@@ -1,0 +1,74 @@
+{
+  "name": "hawking-world-desktop",
+  "productName": "HawkingWorld",
+  "version": "1.2.0",
+  "description": "Ten original 3D landmarks, ready to explore offline.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/verify-bundle.mjs",
+    "start": "electron .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "dist": "npm run build && electron-builder --win dir"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@playwright/test": "1.64.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "cesium": "1.146.0",
+    "electron": "44.9.0",
+    "electron-builder": "26.15.3",
+    "lucide-react": "0.468.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "three": "0.186.1",
+    "three-mesh-bvh": "0.9.16",
+    "typescript": "5.9.3",
+    "vite": "8.3.5",
+    "vite-plugin-static-copy": "4.1.1",
+    "vitest": "5.0.5"
+  },
+  "build": {
+    "appId": "org.hawkingworld.explorer",
+    "productName": "HawkingWorld",
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "dist",
+        "to": "game"
+      },
+      {
+        "from": "THIRD-PARTY-NOTICES.txt",
+        "to": "THIRD-PARTY-NOTICES.txt"
+      }
+    ],
+    "extraFiles": [
+      {
+        "from": "START-HERE.txt",
+        "to": "START-HERE.txt"
+      }
+    ],
+    "win": {
+      "icon": "electron/assets/hawking.ico",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "HawkingWorld-${version}-portable.exe"
+    },
+    "asar": false
+  }
+}

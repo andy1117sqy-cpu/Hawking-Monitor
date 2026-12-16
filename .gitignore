@@ -1,0 +1,16 @@
+# Dependencies (also covered by hawking-world/.gitignore)
+node_modules/
+
+# Build output and the packaged desktop app
+# (HawkingWorld-1.2.0/ is ~520 MB and contains a 236 MB exe that exceeds GitHub's 100 MB per-file limit;
+#  rebuild it from source with `npm run dist` in hawking-world/)
+/HawkingWorld-1.2.0/
+dist/
+release/
+
+# Test artifacts
+test-results/
+
+# OS / editor files
+.DS_Store
+Thumbs.db

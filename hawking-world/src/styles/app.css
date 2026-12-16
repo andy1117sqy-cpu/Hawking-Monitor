@@ -1,0 +1,341 @@
+@import "./exhibition.css";
+
+/* ---- 1.1: shared controls ---- */
+
+.spin {
+  animation: 1.2s linear infinite spin;
+}
+
+.side-rail {
+  top: 31%;
+}
+
+/* With five tools the rail's caption would run into the landmark title on shorter windows. */
+@media (max-height: 1080px) {
+  .rail-caption {
+    display: none;
+  }
+}
+
+.setting-value {
+  float: right;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.setting-range {
+  width: 100%;
+  height: 3px;
+  accent-color: var(--accent);
+  margin: 4px 0 2px;
+  display: block;
+}
+
+.setting-range:disabled {
+  opacity: 0.35;
+}
+
+.atmosphere-chip {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  margin-left: 6px;
+  padding: 3px 7px;
+  font-size: 7px;
+  letter-spacing: 1.2px;
+}
+
+.atmosphere-chip:hover {
+  color: var(--accent);
+}
+
+/* ---- Light & weather panel ---- */
+
+.atmosphere-panel {
+  width: 360px;
+}
+
+.segmented {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 3px;
+  display: flex;
+}
+
+.segmented > button {
+  flex: 1;
+  color: #b4c5c3;
+  background: none;
+  border-radius: 3px;
+  padding: 9px;
+  font-size: 10px;
+}
+
+.segmented > button.active,
+.moment-row > button.active,
+.weather-grid > button.active {
+  color: #18281f;
+  background: var(--accent);
+}
+
+.moment-row {
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 12px;
+  display: flex;
+}
+
+.moment-row > button {
+  color: #b4c5c3;
+  border: 1px solid var(--line);
+  background: #19303988;
+  border-radius: 3px;
+  padding: 5px 8px;
+  font-size: 9px;
+}
+
+.weather-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  display: grid;
+}
+
+.weather-grid > button {
+  color: #b4c5c3;
+  border: 1px solid var(--line);
+  background: #19303988;
+  border-radius: 5px;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 6px;
+  font-size: 9px;
+  display: flex;
+}
+
+.moment-row > button:hover:not(.active),
+.weather-grid > button:hover:not(.active) {
+  background: #34504588;
+}
+
+/* ---- Walk mode ---- */
+
+.walk-hud {
+  z-index: 7;
+  border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  background: #10252bd9;
+  border-radius: 7px;
+  align-items: stretch;
+  gap: 16px;
+  padding: 14px 14px 14px 18px;
+  display: flex;
+  position: absolute;
+  top: 103px;
+  left: 50%;
+  transform: translate(-50%);
+  animation: .2s panel-in;
+}
+
+.walk-hud-copy {
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-width: 200px;
+  display: flex;
+}
+
+.walk-hud-copy strong {
+  font-family: Libre Caslon Display, Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.walk-hud-copy small {
+  color: #93aba5;
+  font-size: 9px;
+}
+
+.walk-exit {
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  padding: 6px 0;
+  display: inline-flex;
+}
+
+.walk-exit kbd {
+  opacity: 0.5;
+  border: 1px solid;
+  border-radius: 2px;
+  padding: 0 3px;
+  font-family: inherit;
+  font-size: 7px;
+}
+
+.walk-map {
+  background: #0a1b20aa;
+  border: 1px solid #d5e6c91a;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.walk-map polyline {
+  fill: none;
+  stroke: #6f8d86;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.walk-map polyline.current {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+}
+
+.walk-arrow {
+  fill: #f2f8e8;
+  stroke: #10252b;
+  stroke-width: 1;
+}
+
+.walking .toast {
+  top: 300px;
+}
+
+.walking .scene-vignette {
+  background: linear-gradient(#071117a0, #0000 18% 60%, #071117d0 94%);
+}
+
+/* ---- Photo mode ---- */
+
+.photo-mode .topbar,
+.photo-mode .side-rail,
+.photo-mode .bottom-area,
+.photo-mode .app-footer,
+.photo-mode .alignment-note,
+.photo-mode .popover,
+.photo-mode .walk-hud,
+.photo-mode .scene-vignette,
+.photo-mode .view-label {
+  display: none;
+}
+
+.photo-guides {
+  z-index: 4;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+
+.photo-guides > span {
+  background: #ffffff38;
+  position: absolute;
+}
+
+.photo-guides > span:nth-child(1) { left: 33.333%; top: 0; bottom: 0; width: 1px; }
+.photo-guides > span:nth-child(2) { left: 66.667%; top: 0; bottom: 0; width: 1px; }
+.photo-guides > span:nth-child(3) { top: 33.333%; left: 0; right: 0; height: 1px; }
+.photo-guides > span:nth-child(4) { top: 66.667%; left: 0; right: 0; height: 1px; }
+
+.comparison .photo-guides {
+  left: 50%;
+}
+
+.shutter-flash {
+  z-index: 25;
+  pointer-events: none;
+  background: #fff;
+  animation: .45s ease-out forwards shutter;
+  position: absolute;
+  inset: 0;
+}
+
+.photo-bar {
+  z-index: 9;
+  border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  background: #10232bd9;
+  border-radius: 7px;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 7px 7px 16px;
+  display: flex;
+  position: absolute;
+  bottom: 34px;
+  left: 50%;
+  transform: translate(-50%);
+  box-shadow: 0 10px 40px #060e1444;
+}
+
+.photo-bar .eyebrow {
+  margin-right: 8px;
+}
+
+.photo-bar > button:not(.primary-button):not(.icon-button) {
+  color: #b4c5c3;
+  background: none;
+  border-radius: 3px;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+  font-size: 10px;
+  display: flex;
+}
+
+.photo-bar > button.active:not(.primary-button) {
+  color: var(--accent);
+  background: #c8deb214;
+}
+
+.capture-button kbd {
+  opacity: 0.5;
+  border: 1px solid;
+  border-radius: 2px;
+  margin-left: 4px;
+  padding: 0 3px;
+  font-family: inherit;
+  font-size: 7px;
+}
+
+@keyframes shutter {
+  0% { opacity: 0.85; }
+  100% { opacity: 0; }
+}
+
+@media (max-width: 900px) {
+  .walk-hud {
+    top: 96px;
+  }
+
+  .walk-map {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+@media (max-width: 600px) {
+  .walk-hud {
+    width: calc(100% - 36px);
+    top: 120px;
+  }
+
+  .walk-hud-copy {
+    min-width: 0;
+  }
+
+  .walk-map {
+    display: none;
+  }
+
+  .photo-bar .eyebrow {
+    display: none;
+  }
+
+  .atmosphere-chip {
+    display: none;
+  }
+}

@@ -1,0 +1,2 @@
+Original procedural geometry and material textures in this folder are dedicated to the public domain under CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/
+Architecture is an artistic approximation; no Google Maps, downloaded scans, or third-party map data are included.

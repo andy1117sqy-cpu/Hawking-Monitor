@@ -1,0 +1,13 @@
+HAWKING WORLD 1.2.0
+
+Double-click HawkingWorld.exe inside this folder. Keep every file together.
+If using the ZIP, use Extract All first; do not run inside the ZIP.
+Close any older running game before opening the updated version.
+No Node.js, npm, PowerShell launcher, browser, server, internet or API key is needed.
+Calibration and diagnostic logs: %APPDATA%\HawkingWorld
+Saved photos: Pictures\HawkingWorld
+
+New in 1.1: walk the streets (G), light and weather (L, E), photo mode (C).
+New in 1.2: refined scenery (smooth curved forms, baked ambient occlusion, a calmer palette),
+painted skies with sun glow, filmic tone mapping and scenes that fade into the horizon.
+Settings are remembered between launches.

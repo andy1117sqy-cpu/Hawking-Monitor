@@ -1,0 +1,847 @@
+{
+  "version": 2,
+  "source": "Original source-informed architectural reconstructions",
+  "license": "CC0-1.0",
+  "scenes": [
+    {
+      "id": "pisa",
+      "origin": [
+        10.396597,
+        43.722952,
+        53
+      ],
+      "vertices": 173121,
+      "triangles": 205981,
+      "materials": 19,
+      "bytes": 8807124,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 8807124,
+          "sha256": "7c1527625aeace6690961e7c5869d68f50dc9264f923b6566e8ff8e80438a86e",
+          "triangles": 205981,
+          "vertices": 173121,
+          "materials": 19
+        }
+      ],
+      "axis": {
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          -3.9,
+          56
+        ]
+      },
+      "description": "Source-informed original architectural approximation of Piazza dei Miracoli, with cathedral, baptistery, Camposanto and museum precincts. The authored tower retains its declared 56 m rise and 3.9 m southward lean for camera alignment.",
+      "features": [
+        "Leaning tower with six columned galleries, open belfry and seven bronze bells",
+        "Striped cathedral, elliptical dome, bronze Saint Rainerius door and roof griffin",
+        "Baptistery with red-tile western half and lead-clad eastern half",
+        "Camposanto north of the cathedral, with open courtyard and Gothic quadrifore",
+        "Connected Sinopie Museum thresholds, hospital perimeter lane and Opera del Duomo arrival",
+        "Porta Nuova through-gate approach, low stone borders and inhabited southern frontage"
+      ],
+      "sources": [
+        {
+          "title": "Opera della Primaziale Pisana — monuments and square plan",
+          "url": "https://www.opapisa.it/mappa/"
+        },
+        {
+          "title": "Baptistery — dimensions and two roof materials",
+          "url": "https://www.opapisa.it/en/square-of-miracles/baptistery/"
+        },
+        {
+          "title": "Cathedral — architecture and exterior decoration",
+          "url": "https://www.opapisa.it/visita/cattedrale/"
+        },
+        {
+          "title": "Camposanto — northern marble boundary and cloister",
+          "url": "https://www.opapisa.it/visita/camposanto/"
+        },
+        {
+          "title": "Tower — seven bells",
+          "url": "https://www.opapisa.it/en/square-of-miracles/tower/"
+        },
+        {
+          "title": "Sinopie Museum — former medieval hospital",
+          "url": "https://www.opapisa.it/visita/museo-delle-sinopie/"
+        }
+      ],
+      "referenceAccuracy": "Source-informed architectural model; dimensions and secondary surroundings are approximated.",
+      "credits": "Original procedural scenery created for The World Through Stephen Hawking’s Eyes. No external imagery or API is used.",
+      "bounds": {
+        "min": [
+          -410,
+          -205,
+          -0.6009551226036254
+        ],
+        "max": [
+          260,
+          265,
+          56.02153712000082
+        ]
+      }
+    },
+    {
+      "id": "liberty",
+      "origin": [
+        -74.0445,
+        40.68925,
+        20
+      ],
+      "vertices": 396091,
+      "triangles": 485858,
+      "materials": 19,
+      "renderTriangles": 385944,
+      "bytes": 50970400,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 5180988,
+          "sha256": "db8e9a4c709868e4e190dc05ad0692bd0fbda21a496a07b896fa1d533888fc24",
+          "triangles": 85996,
+          "vertices": 112006,
+          "materials": 17
+        },
+        {
+          "uri": "sculpture-high.glb",
+          "bytes": 30752464,
+          "sha256": "87ecda254bd2dd3fb71ab09f516f1a7336f08b376d4ce51b062ac5c22cf6df2a",
+          "triangles": 299948,
+          "vertices": 199144,
+          "materials": 2
+        },
+        {
+          "uri": "sculpture-medium.glb",
+          "bytes": 11383568,
+          "sha256": "906acbb139d7b1227dfb1115c202926ff1dcdaaf1c9488d2af2b3b2df17803ad",
+          "triangles": 79959,
+          "vertices": 63770,
+          "materials": 2
+        },
+        {
+          "uri": "sculpture-low.glb",
+          "bytes": 3653380,
+          "sha256": "db09f1a771f19fc782f6338fe7efcc911999387d72fd9f0f30f2e553d616e8d4",
+          "triangles": 19955,
+          "vertices": 21171,
+          "materials": 2
+        }
+      ],
+      "sculpture": {
+        "lods": [
+          {
+            "level": "high",
+            "uri": "sculpture-high.glb",
+            "triangles": 299948,
+            "bounds": {
+              "min": [
+                -8.820839881896973,
+                -4.289262771606445,
+                0.000003826671672868542
+              ],
+              "max": [
+                8.692365646362305,
+                3.996466636657715,
+                46.05002212524414
+              ]
+            },
+            "parts": {
+              "head": 89970,
+              "body": 209978
+            }
+          },
+          {
+            "level": "medium",
+            "uri": "sculpture-medium.glb",
+            "triangles": 79959,
+            "bounds": {
+              "min": [
+                -8.820332527160645,
+                -4.289273738861084,
+                0.0000024884175218176097
+              ],
+              "max": [
+                8.695942878723145,
+                3.996910572052002,
+                46.05003356933594
+              ]
+            },
+            "parts": {
+              "head": 23979,
+              "body": 55980
+            }
+          },
+          {
+            "level": "low",
+            "uri": "sculpture-low.glb",
+            "triangles": 19955,
+            "bounds": {
+              "min": [
+                -8.829007148742676,
+                -4.298737525939941,
+                -0.010713016614317894
+              ],
+              "max": [
+                8.707734107971191,
+                4.009363651275635,
+                46.059288024902344
+              ]
+            },
+            "parts": {
+              "head": 5980,
+              "body": 13975
+            }
+          }
+        ],
+        "atlases": {
+          "head": 2048,
+          "body": 4096
+        }
+      },
+      "name": "Statue of Liberty — original harbor scene",
+      "approximateHeight": 92.99,
+      "groundLevel": 3.25,
+      "features": [
+        "Photo-referenced southeast-facing sculpture in true metres",
+        "Fitted seven-ray crown with 25 observation openings",
+        "Roman-date tablet, articulated grips, advancing foot and broken chains",
+        "Layered mantle, deep underarm drapery and irregular sculpted pleats",
+        "Irregular 11-point Fort Wood and pedestal observation railings",
+        "Open west ferry canopy, sloping gangway and connected Arrival Mall",
+        "Exposed museum stair flight with short roof landing and planted roof",
+        "Ellis Island across open water and irregular contextual mainland waterfronts"
+      ],
+      "sources": [
+        {
+          "title": "NPS: Statue Statistics",
+          "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm"
+        },
+        {
+          "title": "NPS: Statue photographs and sculptural details",
+          "url": "https://www.nps.gov/stli/index.htm"
+        },
+        {
+          "title": "Library of Congress: HAER NY-138 photographic survey",
+          "url": "https://www.loc.gov/item/ny1251/"
+        },
+        {
+          "title": "NPS: Liberty Island Cultural Landscape",
+          "url": "https://www.nps.gov/articles/000/stli-liberty-island-650003.htm"
+        },
+        {
+          "title": "NPS: Liberty Island and Ellis Island maps",
+          "url": "https://www.nps.gov/stli/planyourvisit/maps.htm"
+        },
+        {
+          "title": "NPS: Ellis Architectural Highlights",
+          "url": "https://www.nps.gov/places/000/ellis-architectural-highlights.htm"
+        }
+      ],
+      "referenceAccuracy": "The original sculpture is authored from NPS modern details and the HAER multi-view photographic survey, with published NPS dimensions. Camera perspective is considered; this is a reconstruction rather than a downloaded scan. Surrounding scenery remains an authored approximation.",
+      "bounds": {
+        "min": [
+          -3400,
+          -3100,
+          -3.5
+        ],
+        "max": [
+          3590,
+          3700,
+          541
+        ]
+      }
+    },
+    {
+      "id": "eiffel",
+      "origin": [
+        2.2945,
+        48.85837,
+        35
+      ],
+      "vertices": 284972,
+      "triangles": 165922,
+      "materials": 13,
+      "bytes": 12347976,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 12347976,
+          "sha256": "93418db52cbec8bbeef452acc00b7bbdd6d748fd39ba3085be286fdfd9c132bd",
+          "triangles": 165922,
+          "vertices": 284972,
+          "materials": 13
+        }
+      ],
+      "features": [
+        "Northwest–southeast Trocadéro–École Militaire axis",
+        "Connected Champ de Mars avenues, esplanade entries and bank streets",
+        "Five-arch Pont d’Iéna with continuous crowned deck, supported landings and recessed Seine channel",
+        "Curved Palais de Chaillot wings and terraced Warsaw fountain gardens",
+        "École Militaire central dome, colonnade and courtyards",
+        "Inclined lift rails, stair treads, deck railings and esplanade gardens"
+      ],
+      "sources": [
+        {
+          "title": "Eiffel Tower: key figures",
+          "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+        },
+        {
+          "title": "Eiffel Tower: the esplanade",
+          "url": "https://www.toureiffel.paris/en/explore/parvis"
+        },
+        {
+          "title": "City of Paris: Jardins du Trocadéro",
+          "url": "https://www.paris.fr/lieux/jardins-du-trocadero-1789"
+        },
+        {
+          "title": "AFGC: Pont d’Iéna structural heritage",
+          "url": "https://www.afgc.asso.fr/history-heritage/pont-diena-a-paris/"
+        },
+        {
+          "title": "City of Paris: Trocadéro–Iéna pedestrian precinct",
+          "url": "https://www.paris.fr/pages/plus-vert-plus-pieton-et-apaise-le-secteur-trocadero-iena-va-se-reinventer-26586"
+        },
+        {
+          "title": "Ministry of the Armed Forces: École Militaire heritage",
+          "url": "https://www.defense.gouv.fr/sga/actualites/journees-du-patrimoine-paris-secrets-lecole-militaire"
+        }
+      ],
+      "referenceAccuracy": "Source-informed architectural model; dimensions and secondary surroundings are approximated.",
+      "bounds": {
+        "min": [
+          -1555.6349186104044,
+          -1555.6349186104044,
+          -8
+        ],
+        "max": [
+          1555.6349186104044,
+          1555.6349186104044,
+          330
+        ]
+      }
+    },
+    {
+      "id": "big-ben",
+      "origin": [
+        -0.1246,
+        51.50073,
+        10
+      ],
+      "vertices": 186297,
+      "triangles": 125024,
+      "materials": 16,
+      "bytes": 8306732,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 8306732,
+          "sha256": "b037ac2499609f17c8cd37b497f984820f240a6253817254c551ef502f1479bb",
+          "triangles": 125024,
+          "vertices": 186297,
+          "materials": 16
+        }
+      ],
+      "features": [
+        "Prussian-blue clock frames, Roman numerals, minute ticks and St George shields",
+        "Octagonal 91.4 m Central Tower, 98.5 m Victoria Tower and Westminster Hall roof lantern",
+        "Westminster Abbey twin towers, nave, buttresses, east chapel and cloister",
+        "Continuous Bridge Street, Parliament Square, Whitehall and Victoria Embankment junctions",
+        "Crowned seven-arch Westminster Bridge, supported bank landings, Gothic green railings and lanterns",
+        "Recessed Thames channel, connected Westminster Bridge Road and Lambeth Palace Road, buses and taxis",
+        "Portcullis House, County Hall, courtyard blocks and 32-pod London Eye"
+      ],
+      "sources": [
+        {
+          "title": "UK Parliament: Westminster estate map",
+          "url": "https://www.parliament.uk/globalassets/westminster-map.pdf"
+        },
+        {
+          "title": "Historic England: Westminster Bridge official listing",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066172?section=official-listing"
+        },
+        {
+          "title": "UK Parliament: towers of Parliament",
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/towers-of-parliament/"
+        },
+        {
+          "title": "UK Parliament: Victoria Tower",
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/victoria-tower/"
+        },
+        {
+          "title": "UK Parliament: Westminster Hall",
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/westminsterhall/"
+        },
+        {
+          "title": "UK Parliament: restored blue clock dials",
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/elizabeth-tower-and-big-ben-conservation-works-2017-/turning-big-bens-clock-dials-blue/"
+        },
+        {
+          "title": "Westminster Abbey: architecture",
+          "url": "https://www.westminster-abbey.org/history/explore-our-history/architecture"
+        },
+        {
+          "title": "London Eye: facts",
+          "url": "https://www.londoneye.com/our-company/blog/london-eye-facts/"
+        }
+      ],
+      "referenceAccuracy": "Source-informed architectural model; dimensions and secondary surroundings are approximated.",
+      "bounds": {
+        "min": [
+          -1100,
+          -900.0561381910929,
+          -10
+        ],
+        "max": [
+          1100,
+          900,
+          135.39232433584934
+        ]
+      }
+    },
+    {
+      "id": "colosseum",
+      "origin": [
+        12.49223,
+        41.89021,
+        25
+      ],
+      "vertices": 165633,
+      "triangles": 146667,
+      "materials": 15,
+      "bytes": 7820872,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 7820872,
+          "sha256": "b2b7ce1b1ecc08b02254347a1535026f788dd62b902051404436483438b44ed9",
+          "triangles": 146667,
+          "vertices": 165633,
+          "materials": 15
+        }
+      ],
+      "features": [
+        "Missing southern outer ambulatories, exposed footprint slabs and broken masonry",
+        "Arch of Constantine columns, medallions and attic relief panels",
+        "Low ruined Meta Sudans footprint, matching the present-day site",
+        "Elevated Temple of Venus and Roma terrace, surviving apse, columns and later church",
+        "Connected perimeter streets routed around the Venus and Roma terrace",
+        "Via Sacra in the valley, Arch of Titus and three surviving Basilica of Maxentius bays",
+        "Irregular Palatine and Oppian terraces, retaining walks and umbrella pines",
+        "Ludus Magnus excavated arena, pedestrian bollards, street lamps and visitors"
+      ],
+      "sources": [
+        {
+          "title": "Colosseum Park: southern lost ambulatories",
+          "url": "https://colosseo.it/en/southern-ambulatories/"
+        },
+        {
+          "title": "Colosseum Park: Arch of Constantine and Meta Sudans",
+          "url": "https://colosseo.it/en/area/arch-of-constantine-and-meta-sudans/"
+        },
+        {
+          "title": "Colosseum Park: Temple of Venus and Roma",
+          "url": "https://colosseo.it/en/marvels/temple-of-venus-and-roma/"
+        },
+        {
+          "title": "Colosseum Park: Basilica of Maxentius",
+          "url": "https://colosseo.it/en/marvels/basilica-of-maxentius/"
+        },
+        {
+          "title": "Colosseum Park: Arch of Titus",
+          "url": "https://colosseo.it/en/marvels/arch-of-titus/"
+        },
+        {
+          "title": "Rome tourism office: Ludus Magnus",
+          "url": "https://www.turismoroma.it/it/luoghi/il-ludus-magnus"
+        }
+      ],
+      "referenceAccuracy": "Source-informed architectural model; dimensions and secondary surroundings are approximated.",
+      "bounds": {
+        "min": [
+          -900,
+          -900,
+          -1
+        ],
+        "max": [
+          900,
+          900,
+          49.900000000000006
+        ]
+      }
+    },
+    {
+      "id": "tokyo",
+      "origin": [
+        139.74543,
+        35.65858,
+        18
+      ],
+      "vertices": 499386,
+      "triangles": 273586,
+      "materials": 14,
+      "bytes": 21372496,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 21372496,
+          "sha256": "8000d2d8dba7c78f742111017044c16bd3ef760bf6a844498c6486a8dd385a0c",
+          "triangles": 273586,
+          "vertices": 499386,
+          "materials": 14
+        }
+      ],
+      "features": [
+        "333 m open lattice tower with secondary bracing and striped broadcast mast",
+        "Main Deck at 150 m, Top Deck at 250 m, lift core and 600-step open stair",
+        "Foot Town entrance forecourt, continuous visitor drive, bus lay-by and parking",
+        "East-facing Zojo-ji approach, tiered Daiden roofs and open Sangedatsumon gate",
+        "Connected temple, Shiba Park and Toshogu walks with benches and clear planting margins",
+        "Tokyo Prince Hotel north of the temple and triangular Prince Park Tower to the south",
+        "Joined streets and pavements with curve-aligned markings, cars and varied building setbacks"
+      ],
+      "sources": [
+        {
+          "title": "Tokyo Tower official site and deck heights",
+          "url": "https://ticket.tokyotower.co.jp/en/"
+        },
+        {
+          "title": "Tokyo Tower Foot Town official floor map",
+          "url": "https://www.tokyotower.co.jp/of/files/2022.10.12.TTFT-english-web-final.pdf"
+        },
+        {
+          "title": "Tokyo Tower official open-air staircase guide",
+          "url": "https://en.tokyotower.co.jp/plan/open_air_stair/"
+        },
+        {
+          "title": "Zojo-ji precinct guide and official photographs",
+          "url": "https://www.zojoji.or.jp/en/"
+        },
+        {
+          "title": "Zojo-ji official Shiba Park neighbourhood map",
+          "url": "https://www.zojoji.or.jp/route/"
+        },
+        {
+          "title": "Prince Park Tower official neighbourhood access map",
+          "url": "https://www.princehotels.co.jp/parktower/files/parktower_access_map.pdf"
+        }
+      ],
+      "referenceAccuracy": "Source-informed original reconstruction. Tower and deck heights follow official figures; roof forms and nearby landmark relationships follow official maps and photographs. Walking connections follow the temple neighbourhood route concept. Exact route bends, visitor-drive and bus-bay dimensions, benches, facade modules, planting and background buildings are artistic approximations. The restored temple gate is shown without temporary construction works.",
+      "bounds": {
+        "min": [
+          -1250,
+          -1250,
+          -1
+        ],
+        "max": [
+          1250,
+          1250,
+          333
+        ]
+      }
+    },
+    {
+      "id": "burj",
+      "origin": [
+        55.27438,
+        25.1972,
+        5
+      ],
+      "vertices": 392905,
+      "triangles": 285129,
+      "materials": 15,
+      "bytes": 17680120,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 17680120,
+          "sha256": "255d243bc531a5c7333211fcfc90991001f73dec544679975b6c1bf2087540db",
+          "triangles": 285129,
+          "vertices": 392905,
+          "materials": 15
+        }
+      ],
+      "features": [
+        "828 m tower with three rounded wings around a hexagonal core",
+        "Stepped reflective facade with floor ribbons, silver mullions, ventilation bands and terrace rails",
+        "Curved podium entrances, planted base and narrowing steel spire",
+        "Concave Burj Lake shoreline with low retaining edges, flat promenades, seating and fountain nozzle fields",
+        "Dubai Mall blocks northeast of the tower with rooftop atriums and connected waterfront entrance walks",
+        "Arabesque Souk Al Bahar with courtyard, arched frontage and supported footbridge with sloping landings",
+        "Dhow-shaped Dubai Opera with glass hull, planted roof and connected entrance forecourt",
+        "Joined palm-lined Downtown boulevard and entrance drives, shaded seating, Address Downtown and twin skybridge towers"
+      ],
+      "sources": [
+        {
+          "title": "Burj Khalifa official architecture and design",
+          "url": "https://www.burjkhalifa.ae/the-tower/architecture-design/"
+        },
+        {
+          "title": "SOM Burj Khalifa project and architectural photographs",
+          "url": "https://www.som.com/projects/burj-khalifa/"
+        },
+        {
+          "title": "Burj Khalifa official neighbouring landmarks",
+          "url": "https://www.burjkhalifa.ae/"
+        },
+        {
+          "title": "Emaar Souk Al Bahar and Burj Lake bridge",
+          "url": "https://www.emaarmalls.ae/malls/souk-al-bahar/"
+        },
+        {
+          "title": "Dubai Mall official precinct and adjoining destinations",
+          "url": "https://thedubaimall.com/en/about-us/about-the-dubai-mall"
+        },
+        {
+          "title": "Dubai Opera official dhow-shaped architecture",
+          "url": "https://www.dubaiopera.com/en/our-story"
+        }
+      ],
+      "referenceAccuracy": "Source-informed original reconstruction. The 828 m height, three-wing plan, setbacks, glass facade and landmark identities follow official sources. The Souk-to-Mall bridge connection follows Emaar; its ramps and rail spacing, lake outline, promenade furniture, pergolas, individual setback levels, minor dimensions, street bends, planting, fountain pose and distant skyline are artistic approximations, not survey or photogrammetry data.",
+      "bounds": {
+        "min": [
+          -1900,
+          -1900,
+          -1.2
+        ],
+        "max": [
+          1900,
+          1900,
+          828
+        ]
+      }
+    },
+    {
+      "id": "sydney",
+      "origin": [
+        151.2153,
+        -33.85678,
+        5
+      ],
+      "vertices": 184277,
+      "triangles": 225060,
+      "materials": 19,
+      "bytes": 9452652,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 9452652,
+          "sha256": "87b97f6db3c6fb0fdb99b1d7b58a1c1943850c7d0e567e4931138890d11f5bb0",
+          "triangles": 225060,
+          "vertices": 184277,
+          "materials": 19
+        }
+      ],
+      "name": "Sydney Opera House — original harbor scene",
+      "approximateHeight": 65.1,
+      "groundLevel": 4.4,
+      "features": [
+        "Curved spherical roof sections with radial ribs and tile chevrons",
+        "Bronze-framed amber glazing",
+        "Monumental Steps, paved forecourt and western foyer colonnade",
+        "Connected forecourt, broadwalks and Circular Quay pedestrian route",
+        "Continuous Bennelong Point / garden shore around open Farm Cove",
+        "Circular Quay station with supported viaduct continuations and recessed portals",
+        "Harbour Bridge with 503 m arch, four pylons and long supported road approaches",
+        "Campbell’s Stores, MCA, Customs House and route-cleared contextual city blocks"
+      ],
+      "sources": [
+        {
+          "title": "Sydney Opera House: The spherical solution",
+          "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution"
+        },
+        {
+          "title": "Sydney Opera House: Precinct map",
+          "url": "https://www.sydneyoperahouse.com/sites/default/files/collaborodam_assets/SOH-Precinct-Map-JUL-2023.pdf"
+        },
+        {
+          "title": "Sydney Opera House: Conservation Management Plan",
+          "url": "https://www.sydneyoperahouse.com/sites/default/files/collaborodam_assets/soh-cmp-interactive-1.pdf"
+        },
+        {
+          "title": "Transport for NSW: Sydney Harbour Bridge arch maintenance review",
+          "url": "https://www.transport.nsw.gov.au/sites/default/files/media/documents/rww/projects/01documents/sydney-harbour-bridge/arch-units/sydney-harbour-bridge-arch-units-ref-main.pdf"
+        },
+        {
+          "title": "Heritage NSW: Campbell’s Stores",
+          "url": "https://apps.environment.nsw.gov.au/dpcheritageapp/ViewHeritageItemDetails.aspx?ID=5053151"
+        },
+        {
+          "title": "City of Sydney: History of Customs House",
+          "url": "https://www.cityofsydney.nsw.gov.au/history/history-customs-house"
+        },
+        {
+          "title": "City of Sydney Archives: Maritime Services Board building",
+          "url": "https://archives.cityofsydney.nsw.gov.au/nodes/view/569370"
+        }
+      ],
+      "referenceAccuracy": "Source-informed architectural model; dimensions and secondary surroundings are approximated.",
+      "bounds": {
+        "min": [
+          -2600,
+          -2600,
+          -4
+        ],
+        "max": [
+          2600,
+          2600,
+          309
+        ]
+      }
+    },
+    {
+      "id": "giza",
+      "origin": [
+        31.134202,
+        29.979235,
+        60
+      ],
+      "vertices": 59543,
+      "triangles": 51668,
+      "materials": 13,
+      "bytes": 2847136,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 2847136,
+          "sha256": "01029e13a21aea97836a68efeabe92dd859694becc752571be05b9f0f60a02cf",
+          "triangles": 51668,
+          "vertices": 59543,
+          "materials": 13
+        }
+      ],
+      "name": "Giza Pyramids — original plateau scene",
+      "approximateHeight": 146.4,
+      "groundLevel": 0,
+      "features": [
+        "Khufu, Khafre and Menkaure in their southwest sequence and cardinal orientation",
+        "Weathered stepped limestone courses, Khafre’s surviving pale upper casing and Menkaure’s lower pink granite",
+        "East-facing Great Sphinx with recumbent lion body, worn royal head, paws, nemes and Dream Stela",
+        "Lower Sphinx quarry, valley temples and connected sloping causeways to upper temple ruins",
+        "Three eastern queens’ pyramids at Khufu and three southern subsidiary pyramids at Menkaure",
+        "Selected mastaba compounds with shafts and chapels, southern boat pits and fallen granite",
+        "Continuous plateau access routes and quarry viewing walk across a sloping limestone landscape"
+      ],
+      "sources": [
+        {
+          "title": "Egypt Ministry of Tourism and Antiquities: Giza Plateau",
+          "url": "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau/"
+        },
+        {
+          "title": "Egypt Ministry: The Great Pyramid",
+          "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/"
+        },
+        {
+          "title": "Egypt Ministry: The Great Sphinx",
+          "url": "https://egymonuments.gov.eg/monuments/the-great-sphinx/"
+        },
+        {
+          "title": "AERA: Searching for a City — Giza landscape and monument layout",
+          "url": "https://aeraweb.org/searching-for-a-city/"
+        },
+        {
+          "title": "AERA: Khentkawes Town and the Menkaure Valley Temple",
+          "url": "https://aeraweb.org/projects/kkt-mvt/"
+        },
+        {
+          "title": "University of Memphis, Institute of Egyptian Art and Archaeology: Giza Plateau",
+          "url": "https://www.memphis.edu/egypt/resources/colortour/giza2.php"
+        }
+      ],
+      "referenceAccuracy": "Source-informed present-day architectural and landscape approximation; relative monument positions and principal dimensions guide original authored geometry. Secondary ruins, terrain and visitor routes are simplified, not a surveyed archaeological plan.",
+      "bounds": {
+        "min": [
+          -16199.167078788576,
+          -16276.73602607783,
+          -75.97230866570509
+        ],
+        "max": [
+          15799.094689789074,
+          15715.572772466438,
+          146.4
+        ]
+      }
+    },
+    {
+      "id": "fushimi-inari",
+      "origin": [
+        135.77265,
+        34.9671,
+        40
+      ],
+      "vertices": 58874,
+      "triangles": 54284,
+      "materials": 14,
+      "bytes": 2855584,
+      "assets": [
+        {
+          "uri": "scene.glb",
+          "bytes": 2855584,
+          "sha256": "eb482194c60d1d7616ac7bcc6aac48bfc0f9faeb27329a590ac59f0bea727352",
+          "triangles": 54284,
+          "vertices": 58874,
+          "materials": 14
+        }
+      ],
+      "name": "Fushimi Inari Taisha — Senbon Torii and wooded shrine trail",
+      "groundLevel": 0.12,
+      "approximateHeight": 155,
+      "features": [
+        "Paired vermilion Senbon Torii tunnels with curved black-capped crossbars",
+        "Connected stone approach, open two-storey Romon gate and shrine court",
+        "Sweeping cypress-style roof forms and vermilion Honden framework",
+        "Curving lower-mountain climb with stair treads embedded in shared terrain",
+        "Okusha prayer clearing, fox guardians, stone lanterns and otsuka worship stones",
+        "Irregular cedar and broadleaf woodland kept clear of walking paths",
+        "Small pond prayer branch inspired by the Kumatakasha precinct"
+      ],
+      "sources": [
+        {
+          "title": "Fushimi Inari Taisha: official precinct and mountain map",
+          "url": "https://inari.jp/en/map/"
+        },
+        {
+          "title": "Fushimi Inari Taisha: Inariyama",
+          "url": "https://inari.jp/en/map/spot_01/"
+        },
+        {
+          "title": "Fushimi Inari Taisha: Senbon Torii",
+          "url": "https://inari.jp/en/map/spot_07/"
+        },
+        {
+          "title": "Fushimi Inari Taisha: Romon",
+          "url": "https://inari.jp/en/map/spot_02/"
+        },
+        {
+          "title": "Fushimi Inari Taisha: Honden",
+          "url": "https://inari.jp/en/map/spot_03/"
+        },
+        {
+          "title": "Fushimi Inari Taisha: Okusha Hohaisho",
+          "url": "https://inari.jp/en/map/spot_08/"
+        },
+        {
+          "title": "Fushimi Inari Taisha: Kumatakasha",
+          "url": "https://inari.jp/en/map/spot_09/"
+        }
+      ],
+      "referenceAccuracy": "Original source-informed artistic approximation of the main precinct, paired Senbon Torii and a lower Inari foothill trail section. The official mountain summit is 233 m above sea level; this scene does not reproduce the complete mountain circuit or exact surveyed distances, elevations, gate count or shrine dimensions. The contextual pond is compressed into the authored trail composition. No official photographs or map artwork are included.",
+      "bounds": {
+        "min": [
+          -180,
+          -140,
+          -0.8
+        ],
+        "max": [
+          468,
+          346,
+          142.7185769677384
+        ]
+      }
+    }
+  ]
+}
